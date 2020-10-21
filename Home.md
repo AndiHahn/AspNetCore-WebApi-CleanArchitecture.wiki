@@ -10,5 +10,7 @@ The compile-time dependency strictly goes from UI -> BL -> DAL.
 
 Clean architecture in the year 2020 has an important advantage to traditional layered architecture.
 
+to be continued soon...
+
 
 ![clean architecture](https://github.com/AndiHahn/AspNetCore-WebApi-CleanArchitecture/blob/main/doc/CleanArchitecture.png)
