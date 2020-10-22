@@ -16,5 +16,34 @@ To reach this infrastructure/data access interfaces are defined in the applicati
 
 ![clean architecture](https://github.com/AndiHahn/AspNetCore-WebApi-CleanArchitecture/blob/main/doc/CleanArchitecture.png)
 
+## Project structure:
+#### CleanArchitecture.Domain
+The domain project contains business domain rules, which are supposed to not be changed very often, such as domain model (entities), enums, ...
+
+#### CleanArchitecture.Core.Interfaces
+This project holds all domain relevant interfaces and models, which are then implemented in core and infrastructure project. This can be interfaces which expose CRUD operations on entities to be used later in the API, or interfaces to access infrastructure like database context, storages, email service, ...
+
+#### CleanArchitecture.Core
+Here business relevant implementations are done. Several use cases are implemented, to represent the business rules, such as Services to enable CRUD operations on entities.
+
+#### CleanArchitecture.Infrastructure
+This project encapsulates access to infrastructure, such as SQL database, Storages, Services (Email, ...). Services and Repositories are implemented, wheras the interfaces are defined in the core project.
+
+#### CleanArchitecture.Web
+Here the REST API controllers are implemented. The API is the only interface which is provided by the application to use from outside. The controllers uses the services/use cases implemented in the core project.
+
+#### CleanArchitecture.Tests.Shared
+Contains classes/types, which can be used in all other test projects (for example builder classes for entities)
+
+#### CleanArchitecture.UnitTests
+This project carry unit tests. Specially application core functionality is tested here.
+
+#### CleanArchitecture.IntegrationTests
+Integration tests are implemented here. Tests are written for infrastructure services/repositories with Entity Framework Core inmemory provider or/and azure storage emulator.
+
+#### CleanArchitecture.FunctionalTests
+The API, including authentication and middlewares is tested here. Http requests to the API are made to test the whole functionality (including infrastructure).
+
+
 ![project dependency diagram](https://github.com/AndiHahn/AspNetCore-WebApi-CleanArchitecture/blob/main/doc/DependencyDiagram.png)
 
