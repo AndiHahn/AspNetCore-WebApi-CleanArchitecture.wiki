@@ -12,7 +12,7 @@ on layerd architecture strictly goes from UI -> BL -> DAL. This means, the busin
 By using dependency inversion principle, you will end up in clean architecture (onion architecture).
 The business logic and domain model are put to the center of the application, whereas data access implementation (infrastructure)
 depends on the application core.
-To reach this infrastructure/data access interfaces are defined in the application core, which are then implemented in the infrastructure layer.
+To reach this, infrastructure and data access interfaces are defined in the application core, which are then implemented in the infrastructure layer.
 
 ![clean architecture](https://github.com/AndiHahn/AspNetCore-WebApi-CleanArchitecture/blob/main/doc/CleanArchitecture.png)
 
@@ -30,7 +30,7 @@ Here business relevant implementations are done. Several use cases are implement
 This project encapsulates access to infrastructure, such as SQL database, Storages, Services (Email, ...). Services and Repositories are implemented, wheras the interfaces are defined in the core project.
 
 #### CleanArchitecture.Web
-Here the REST API controllers are implemented. The API is the only interface which is provided by the application to use from outside. The controllers uses the services/use cases implemented in the core project.
+Here the REST API controllers are implemented. The API is the only interface which is provided by the application to use from outside. The controllers uses the services/use cases which are implemented in the core project.
 
 #### CleanArchitecture.Tests.Shared
 Contains classes/types, which can be used in all other test projects (for example builder classes for entities)
