@@ -19,7 +19,7 @@ If some special functionality is used, an own QueryParameter class can be create
 
 # Problem Details:
 To return details on an error status code, the Problem details object is used (according to RFC 7807).  
-As in an ASP.NET Core project, an error object can only be returned for "BadRequest" and "NotFound" ActionResults, i'm using the "Hellang.Middleware.ProblemDetails" nuget package, which enables to return problem details also for error codes 401/403/...
+As in an ASP.NET Core project, an error object can only be returned for "BadRequest" and "NotFound" ActionResults, i'm using the "Hellang.Middleware.ProblemDetails" nuget package, which enables to return problem details also for error codes 401/403/...  
 This package allows it, to map Exceptions to Status Codes.  
 In the Domain project, i have declared following Exceptions:
 - BadRequestException (400)
