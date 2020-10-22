@@ -44,6 +44,9 @@ Integration tests are implemented here. Tests are written for infrastructure ser
 #### CleanArchitecture.FunctionalTests
 The API, including authentication and middlewares is tested here. Http requests to the API are made to test the whole functionality (including infrastructure).
 
+## Project dependency diagram:
+This diagram shows the project dependencies. As you can see, the domain and core project represents the application core, wheras the Web
+and Infrastructure projects depends on them.
 
 ![project dependency diagram](https://github.com/AndiHahn/AspNetCore-WebApi-CleanArchitecture/blob/main/doc/DependencyDiagram.png)
 
