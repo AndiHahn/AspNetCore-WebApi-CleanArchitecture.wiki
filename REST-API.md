@@ -29,5 +29,5 @@ In the Domain project, i have declared following Exceptions:
 
 These Exceptions are mapped to the corresponding Status Code (reference in code: CleanArchitecture.Web.Extensions).  
 If any of these Exceptions is thrown in the application code, automatically the corresponding problem details object is returned 
-in the response message. In development mode or if set as environment variable, the stack trace in case of an error code can be
+in the response message. In development mode or if set as environment variable, the stack trace in case of an error code is
 added to the problem details object.
