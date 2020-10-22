@@ -50,3 +50,6 @@ and Infrastructure projects depends on them.
 
 ![project dependency diagram](https://github.com/AndiHahn/AspNetCore-WebApi-CleanArchitecture/blob/main/doc/DependencyDiagram.png)
 
+# REST API
+See next page: 
+![project dependency diagram](https://github.com/AndiHahn/AspNetCore-WebApi-CleanArchitecture/wiki/REST API)
