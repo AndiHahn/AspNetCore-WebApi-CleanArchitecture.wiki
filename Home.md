@@ -12,7 +12,7 @@ on layerd architecture strictly goes from UI -> BL -> DAL. This means, the busin
 By using dependency inversion principle, you will end up in clean architecture (onion architecture).
 The business logic and domain model are put to the center of the application, whereas data access implementation (infrastructure)
 depends on the application core.
-To reach this infrastructure/data access interfaces are defined in the application core, which are implemented in the infrastructure layer.
+To reach this infrastructure/data access interfaces are defined in the application core, which are then implemented in the infrastructure layer.
 
 to be continued soon...
 
