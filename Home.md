@@ -14,7 +14,7 @@ The business logic and domain model are put to the center of the application, wh
 depends on the application core.
 To reach this infrastructure/data access interfaces are defined in the application core, which are then implemented in the infrastructure layer.
 
-to be continued soon...
-
-
 ![clean architecture](https://github.com/AndiHahn/AspNetCore-WebApi-CleanArchitecture/blob/main/doc/CleanArchitecture.png)
+
+![project dependency diagram](https://github.com/AndiHahn/AspNetCore-WebApi-CleanArchitecture/blob/main/doc/DependencyDiagram.png)
+
