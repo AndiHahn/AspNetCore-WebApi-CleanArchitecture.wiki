@@ -26,7 +26,7 @@ In this project, models (DTO's) are defined. Model objects in general are used t
 #### CleanArchitecture.Core.Interfaces
 This project holds all domain relevant interfaces, wich are then implemented in application and infrastructure project. This can be interfaces with CRUD operations on entities/resources, or interfaces to access infrastructure, like database context, storages, email service, ...
 
-#### CleanArchitecture.Application
+#### CleanArchitecture.Application (Core)
 Here, business relevant implementations are done.
 - CRUD-services: implement simple CRUD-operations on entities/resources
 - Use cases: implements specific use cases with CQRS-pattern (which often affect changes on multiple database entities)
