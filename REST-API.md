@@ -25,9 +25,8 @@ In the Domain project, i have declared following Exceptions:
 - BadRequestException (400)
 - NotFoundException (404)
 - ConflictException (409)
-- ProgrammingException (500)
 
 These Exceptions are mapped to the corresponding Status Code (reference in code: CleanArchitecture.Web.Extensions).  
 If any of these Exceptions is thrown in the application code, automatically the corresponding problem details object is returned 
-in the response message. In development mode or if set as environment variable, the stack trace in case of an error code is
+in the response message. In development mode, or if set as environment variable, the stack trace in case of an error is
 added to the problem details object.
