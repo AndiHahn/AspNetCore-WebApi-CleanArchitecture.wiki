@@ -17,19 +17,13 @@ To reach this, infrastructure and data access interfaces are defined in the appl
 ![clean architecture](https://github.com/AndiHahn/AspNetCore-WebApi-CleanArchitecture/blob/main/doc/CleanArchitecture.png)
 
 ## Project structure:
-#### CleanArchitecture.Domain
-The domain project contains business domain rules, such as domain model (entities), enums, ...
+#### CleanArchitecture.XxxModule.Core
+The core project contains business domain rules, such as domain model (entities), enums, ...
+This project also contains interfaces, which are implemented in the infrastructure layer.
 
-#### CleanArchitecture.Core.Models
-In this project, models (DTO's) are defined. Model objects in general are used to send/retrieve data to/from a client who uses the API. Therefore entities are mapped to models to not show domain specific or database entities to the client.
-
-#### CleanArchitecture.Core.Interfaces
-This project holds all domain relevant interfaces, wich are then implemented in application and infrastructure project. This can be interfaces with CRUD operations on entities/resources, or interfaces to access infrastructure, like database context, storages, email service, ...
-
-#### CleanArchitecture.Application (Core)
-Here, business relevant implementations are done.
-- CRUD-services: implement simple CRUD-operations on entities/resources
-- Use cases: implements specific use cases with CQRS-pattern (which often affect changes on multiple database entities)
+#### CleanArchitecture.XxxModule.Application
+Here, business relevant implementations are done. (business logic)
+- Use cases: implements specific use cases with CQRS-pattern
 - Validations, Services
 
 #### CleanArchitecture.Infrastructure
@@ -42,7 +36,7 @@ Here the REST API controllers are implemented. The API is the only interface whi
 Contains classes/types, which can be used in all other test projects (for example builder classes for entities)
 
 #### CleanArchitecture.UnitTests
-This project carry unit tests. Specially application core functionality is tested here.
+This project contains unit tests. Specially application core functionality is tested here.
 
 #### CleanArchitecture.IntegrationTests
 Integration tests are implemented here. Tests are written for infrastructure services/repositories with Entity Framework Core inmemory provider, azure storage emulator or real databases.
