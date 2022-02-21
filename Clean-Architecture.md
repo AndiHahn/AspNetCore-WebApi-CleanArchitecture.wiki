@@ -26,10 +26,10 @@ Here, business relevant implementations are done. (business logic)
 - Use cases: implements specific use cases with CQRS-pattern
 - Validations, Services
 
-#### CleanArchitecture.Infrastructure
+#### CleanArchitecture.XxxModule.Infrastructure
 This project encapsulates access to infrastructure, such as SQL database, Storages, Services (Email, ...). Services and Repositories are implemented, wheras the interfaces are defined in the core project.
 
-#### CleanArchitecture.Web
+#### CleanArchitecture.Web.Api
 Here the REST API controllers are implemented. The API is the only interface which is provided by the application to use from outside. The controllers uses the services/use cases which are implemented in the core project.
 
 #### CleanArchitecture.Tests.Shared
